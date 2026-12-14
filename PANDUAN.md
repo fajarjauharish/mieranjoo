@@ -217,3 +217,17 @@ Jika nama file sama dengan yang lama, foto otomatis tertimpa.
 | Tombol WhatsApp salah nomor | Nomor di `config.js` belum diawali 62 |
 | Perubahan belum terlihat | Tunggu 1 sampai 2 menit, lalu tekan Ctrl+F5 |
 | Produk tidak tampil | Kode `category` salah ketik (harus persis `mie-ranjoo`, `dimsum`, atau `minuman`) |
+
+---
+
+## Bonus: mengganti warna website
+
+Buka `style.css`, lihat bagian paling atas (`:root`). Cukup ganti kode warna di sana:
+
+```css
+--accent: #e10600;   /* merah utama (tombol, harga) */
+--yellow: #ffc400;   /* kuning (aksen, nama kedai) */
+--brown:  #111111;   /* hitam (header, footer, teks) */
+--cream:  #fff8e1;   /* warna latar halaman */
+```
+Kode warna bisa dicari di Google dengan kata kunci "color picker".
